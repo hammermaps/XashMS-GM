@@ -13,7 +13,7 @@ GNU General Public License for more details.
 */
 
 #pragma once
-#include <fmt/core.h>
+#include <fmt/format.h>
 #include <cstdio>
 #include <vector>
 #include <string_view>

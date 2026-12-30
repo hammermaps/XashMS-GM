@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
   "name": "xash-ms",
   "version-string": "latest",
-  "builtin-baseline": "733141279aedd0af5268f724431ecfc084197d7f",
+  "builtin-baseline": "42b4d1e6837c17c1208345c539dc3589fa184084",
   "dependencies": [
     { "name": "fmt", "version>=": "10.2.1#2" },
     { "name": "scnlib", "version>=": "4.0.1#1" },

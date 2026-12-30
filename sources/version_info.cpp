@@ -15,7 +15,7 @@ GNU General Public License for more details.
 #include "version_info.h"
 #include <string_view>
 #include <scn/scan.h>
-#include <fmt/core.h>
+#include <fmt/format.h>
 
 VersionInfo::VersionInfo() :
 	major(0), minor(0), patch(std::nullopt)

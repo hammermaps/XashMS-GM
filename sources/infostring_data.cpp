@@ -13,7 +13,7 @@ GNU General Public License for more details.
 */
 
 #include "infostring_data.h"
-#include <fmt/core.h>
+#include <fmt/format.h>
 
 InfostringData::InfostringData(const std::string &data)
 {

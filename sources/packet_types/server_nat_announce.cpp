@@ -13,7 +13,7 @@ GNU General Public License for more details.
 */
 
 #include "server_nat_announce.h"
-#include <fmt/core.h>
+#include <fmt/format.h>
 
 ServerNatAnnounce::ServerNatAnnounce(const NetAddress &clientAddress) :
 	m_clientAddress(clientAddress)

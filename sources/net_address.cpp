@@ -13,9 +13,10 @@ GNU General Public License for more details.
 */
 
 #include "net_address.h"
-#include <fmt/core.h>
+#include <fmt/format.h>
 #include <event2/util.h>
 #include <stdint.h>
+#include <cstring>
 #include <stdexcept>
 
 NetAddress::NetAddress(AddressFamily family) :

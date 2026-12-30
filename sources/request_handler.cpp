@@ -21,6 +21,7 @@ GNU General Public License for more details.
 #include "server_nat_announce.h"
 #include "client_query_response.h"
 #include "utils.h"
+#include <cstring>
 
 RequestHandler::RequestHandler(ServerList &serverList, ConfigManager &configManager) :
 	m_serverList(serverList),
